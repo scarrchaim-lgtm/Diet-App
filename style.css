@@ -1,0 +1,148 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #f5f7fa, #e8ecf3);
+  color: #222;
+}
+
+.app {
+  width: min(950px, 94%);
+  margin: auto;
+  padding: 24px 0 40px;
+}
+
+.hero {
+  background: #222;
+  color: white;
+  padding: 28px;
+  border-radius: 20px;
+  margin-bottom: 18px;
+}
+
+.hero h1 {
+  margin: 0 0 8px;
+  font-size: 38px;
+}
+
+.hero p {
+  margin: 0;
+  color: #ddd;
+}
+
+.card {
+  background: white;
+  border-radius: 18px;
+  padding: 20px;
+  margin: 16px 0;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+}
+
+h2 {
+  margin-top: 0;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+input {
+  width: 100%;
+  padding: 13px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+button {
+  padding: 13px 16px;
+  border-radius: 12px;
+  border: none;
+  background: #222;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+button.secondary {
+  background: #666;
+}
+
+button.danger {
+  background: #b00020;
+  margin-top: 8px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 12px;
+}
+
+.stat {
+  background: #f1f3f8;
+  padding: 16px;
+  border-radius: 14px;
+}
+
+.stat span {
+  display: block;
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.stat strong {
+  font-size: 20px;
+}
+
+.result,
+.food-item {
+  border-top: 1px solid #eee;
+  padding: 14px 0;
+}
+
+.food-title {
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.muted,
+.small {
+  color: #666;
+  font-size: 14px;
+}
+
+.good {
+  color: #087f23;
+}
+
+.bad {
+  color: #b00020;
+}
+
+@media (max-width: 600px) {
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  button {
+    width: 100%;
+  }
+}

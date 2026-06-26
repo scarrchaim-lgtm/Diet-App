@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calorie Counter App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="hero">
+      <h1>Calorie Counter</h1>
+      <p>Set your daily goal, search foods, enter grams, and track your nutrition.</p>
+    </section>
+
+    <section class="card">
+      <h2>Daily Goal</h2>
+      <div class="row">
+        <input id="goalInput" type="number" placeholder="Daily calories, e.g. 1800" />
+        <button onclick="saveGoal()">Save Goal</button>
+        <button class="secondary" onclick="resetDay()">Reset Today</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Today</h2>
+      <div class="stats">
+        <div class="stat"><span>Goal</span><strong id="goalText">0 kcal</strong></div>
+        <div class="stat"><span>Eaten</span><strong id="calText">0 kcal</strong></div>
+        <div class="stat"><span>Left</span><strong id="leftText">0 kcal</strong></div>
+        <div class="stat"><span>Protein</span><strong id="proteinText">0 g</strong></div>
+        <div class="stat"><span>Carbs</span><strong id="carbsText">0 g</strong></div>
+        <div class="stat"><span>Fat</span><strong id="fatText">0 g</strong></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Search Food</h2>
+      <div class="row">
+        <input id="searchInput" placeholder="Search: chicken, rice, apple..." oninput="searchFoods()" />
+      </div>
+      <div id="results"></div>
+    </section>
+
+    <section class="card">
+      <h2>Add Custom Food</h2>
+      <p class="muted">Enter nutrition per 100g.</p>
+      <div class="grid">
+        <input id="customName" placeholder="Food name" />
+        <input id="customCal" type="number" placeholder="Calories / 100g" />
+        <input id="customProtein" type="number" placeholder="Protein / 100g" />
+        <input id="customCarbs" type="number" placeholder="Carbs / 100g" />
+        <input id="customFat" type="number" placeholder="Fat / 100g" />
+      </div>
+      <button onclick="addCustomFood()">Save Custom Food</button>
+    </section>
+
+    <section class="card">
+      <h2>Foods Eaten Today</h2>
+      <div id="foodList"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
